@@ -8,4 +8,4 @@ Whats in it(WIPs Section)
 * Elections.py
     * Its the elections(Doesnt work rn ill get to fixing that soon™)
 * StatsOverhaul.py
-    * [References/Cheats]()
+    * [References/Cheats](https://github.com/Xnightslayer99/Hypixel-Skyblock-but-in-Python/wiki/References-Cheats)
