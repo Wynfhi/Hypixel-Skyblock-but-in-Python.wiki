@@ -1,7 +1,7 @@
-the command 'uuddlrlrba' is a reference to the konami code
-* grants the user the ability to change stats(currently only strength and damage multiplier is supported)
-the cheat code 'SK!ULT' and its other variant is a reference to Shovel Knight's cheat code of the same name
-* grants the user infinite hp
+The command 'uuddlrlrba' is a reference to the konami code
+* Grants the user the ability to change stats(currently only strength and damage multiplier is supported)
+The cheat code 'SK!ULT' and its other variant is a reference to Shovel Knight's cheat code of the same name
+* Grants the user infinite hp
 The name 'monika' or 'Monika' is a reference to Monika from dllc and how the creator of this(me aka Xnightslayer99) is a simp for
 * makes basically every stat to its maximum value
 The decheat code 'mon-ika' or 'Mon-ika' is a reference to how Monika in Monika After Story doesn't like her name to be spelled incorrectly
